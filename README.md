@@ -32,7 +32,7 @@ Aplikasi web sederhana untuk mencatat tugas sekolah, memantau progres belajar le
 
 ## Link Demo & Presentasi
 ![Tampilan Utama](docs/screenshot.png)
-- **Website Online:** [Link Vercel/Netlify Kamu](URL-DEPLOY)
+- **Website Online:** https://tugas-akhir-boomr0f0w-harun8-ec32.vercel.app/
 - **Slide Presentasi:** [Link Slide Kamu](URL-ATAU-PATH-SLIDE)
 - **Video Demo:** [Link Rekaman Jam.dev](URL-JAM)
 
@@ -46,3 +46,4 @@ Aplikasi web sederhana untuk mencatat tugas sekolah, memantau progres belajar le
 - [x] Pencarian, filter, detail tugas, dan tombol prioritas berjalan lancar
 - [x] Grafik dan angka di Dashboard otomatis berubah sesuai data
 - [x] Tampilan rapi di layar HP maupun laptop
+ x1
