@@ -33,8 +33,9 @@ Aplikasi web sederhana untuk mencatat tugas sekolah, memantau progres belajar le
 ## Link Demo & Presentasi
 ![Tampilan Utama](docs/screenshot.png)
 - **Website Online:** https://tugas-akhir-boomr0f0w-harun8-ec32.vercel.app/
-- **Slide Presentasi:** [Link Slide Kamu](URL-ATAU-PATH-SLIDE)
-- **Video Demo:** [Link Rekaman Jam.dev](URL-JAM)
+- **Slide Presentasi:** https://docs.google.com/presentation/d/1GijYKlAeJAaR1W1pJbz3fIuw-T2FpcltrV7kbe4VZnE/edit?usp=sharing
+
+- **Video Demo:** https://jam.dev/c/35fe178e-fae2-4b91-a409-e76b4e3febf5
 
 ## Dokumen Proyek
 - [DESIGN.md](DESIGN.md) — Rancangan awal aplikasi
@@ -46,4 +47,3 @@ Aplikasi web sederhana untuk mencatat tugas sekolah, memantau progres belajar le
 - [x] Pencarian, filter, detail tugas, dan tombol prioritas berjalan lancar
 - [x] Grafik dan angka di Dashboard otomatis berubah sesuai data
 - [x] Tampilan rapi di layar HP maupun laptop
- x1
